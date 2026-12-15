@@ -386,8 +386,8 @@
       </div>
 
       <div class="collage">
-        <img class="tall" src="assets/room-3share.jpg" alt="Clean 3-sharing room with fresh beds">
-        <img src="assets/room-single.jpg" alt="Bed with personal wardrobe">
+        <img class="tall" src="assets/room-a.jpg" alt="Clean 3-sharing room with fresh beds">
+        <img src="assets/room-d.jpg" alt="Bed with wooden wardrobes">
         <img src="assets/bathroom.jpg" alt="Clean bathroom with geyser">
         <div class="float f1"><span class="ic">🌸</span><div><b>Girls only</b><small>Safe &amp; disciplined</small></div></div>
         <div class="float f2"><span class="ic">🔐</span><div><b>Biometric entry</b><small>+ CCTV at the door</small></div></div>
@@ -475,10 +475,10 @@
         <div class="tour-head reveal">
           <div><h3>Take a look around</h3><p>Real photos and short videos. Pick a category, then swipe or tap the arrows.</p></div>
           <div class="tabs" id="tabs" role="tablist" aria-label="Photo categories">
-            <button class="on" data-t="rooms" role="tab">🛏️ Rooms <small>4</small></button>
+            <button class="on" data-t="rooms" role="tab">🛏️ Rooms <small>7</small></button>
             <button data-t="building" role="tab">🏢 Building &amp; entry <small>2</small></button>
             <button data-t="bath" role="tab">🚿 Bathroom <small>1</small></button>
-            <button data-t="video" role="tab">🎥 Videos <small>3</small></button>
+            <button data-t="video" role="tab">🎥 Videos <small>4</small></button>
           </div>
         </div>
         <div class="tour-body reveal">
@@ -690,10 +690,13 @@
   // photo & video tour
   const TOUR = {
     rooms: [
+      {src:'assets/room-a.jpg', t:'3 Sharing Room', n:'3 Sharing', s:'Three cots, a wardrobe and a big window.'},
       {src:'assets/room-4share.jpg', t:'4 Sharing Room', n:'4 Sharing', s:'Spacious room with wardrobes and two ceiling fans.'},
-      {src:'assets/room-3share.jpg', t:'3 Sharing Room', n:'3 Sharing', s:'Fresh beds, ready for you to move in.'},
-      {src:'assets/room-single.jpg', t:'Bed & Wardrobe', n:'Bed & wardrobe', s:'Wooden wardrobe with a mirror to keep your things.'},
-      {src:'assets/room-lived.jpg', t:'Bright, Airy Room', n:'Bright room', s:'Bright rooms with large windows and curtains.'}
+      {src:'assets/room-b.jpg', t:'Bright, Spacious Room', n:'Spacious room', s:'Long, bright room with tiled floors and good light.'},
+      {src:'assets/room-c.jpg', t:'Beds & Wardrobe', n:'Beds & wardrobe', s:'Wooden wardrobe with a mirror to keep your things.'},
+      {src:'assets/room-d.jpg', t:'Room with Wardrobes', n:'Wardrobes', s:'Separate wardrobes, a window and a wall clock.'},
+      {src:'assets/room-e.jpg', t:'Clean, Airy Room', n:'Airy room', s:'Freshly cleaned room with a study table.'},
+      {src:'assets/room-f.jpg', t:'Cosy Shared Room', n:'Cosy room', s:'Comfortable cots with clean bedsheets.'}
     ],
     building: [
       {src:'assets/building.jpg', t:'Our Building', n:'Building', s:'976, Garg Avenue, 9th Main, New Thippasandra.'},
@@ -704,8 +707,9 @@
     ],
     video: [
       {v:'assets/tour-entrance.mp4', src:'assets/tour-entrance.jpg', t:'Entrance & Lift', n:'Entrance & lift', s:'Walk in through the main door to the ground floor and lift.'},
-      {v:'assets/tour-3share.mp4', src:'assets/tour-3share.jpg', t:'3 Sharing Room Tour', n:'3 Sharing', s:'A quick look at the beds and wardrobes.'},
-      {v:'assets/tour-4share.mp4', src:'assets/tour-4share.jpg', t:'4 Sharing Room Tour', n:'4 Sharing', s:'A room our residents live in.'}
+      {v:'assets/tour-room1.mp4', src:'assets/tour-room1.jpg', t:'Shared Room Tour', n:'Room tour 1', s:'A quick walk through a room our residents live in.'},
+      {v:'assets/tour-room2.mp4', src:'assets/tour-room2.jpg', t:'Room 102 Tour', n:'Room 102', s:'Beds by the window and wardrobes near the door.'},
+      {v:'assets/tour-room3.mp4', src:'assets/tour-room3.jpg', t:'Room Tour', n:'Room tour 2', s:'Beds, wardrobes and plug points in every room.'}
     ]
   };
   const $ = id => document.getElementById(id);
